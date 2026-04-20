@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="7" passed="7" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-04-10T16:16:35 IST" name="Default suite" finished-at="2026-04-10T16:17:50 IST" duration-ms="75652">
+    <groups>
+    </groups>
+    <test started-at="2026-04-10T16:16:35 IST" name="Default test" finished-at="2026-04-10T16:17:50 IST" duration-ms="75652">
+      <class name="Demo.OrangeHrm">
+        <test-method is-config="true" signature="setup()[pri:0, instance:Demo.OrangeHrm@6e171cd7]" started-at="2026-04-10T16:16:35 IST" name="setup" finished-at="2026-04-10T16:16:42 IST" duration-ms="6994" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="LoginInvalidCreditional()[pri:1, instance:Demo.OrangeHrm@6e171cd7]" started-at="2026-04-10T16:16:42 IST" name="LoginInvalidCreditional" finished-at="2026-04-10T16:16:45 IST" duration-ms="3557" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LoginInvalidCreditional -->
+        <test-method signature="LoginTestWithValidCreditional()[pri:2, instance:Demo.OrangeHrm@6e171cd7]" started-at="2026-04-10T16:16:45 IST" name="LoginTestWithValidCreditional" finished-at="2026-04-10T16:16:49 IST" duration-ms="3203" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LoginTestWithValidCreditional -->
+        <test-method signature="addEmployee()[pri:3, instance:Demo.OrangeHrm@6e171cd7]" started-at="2026-04-10T16:16:49 IST" name="addEmployee" finished-at="2026-04-10T16:17:03 IST" duration-ms="14045" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addEmployee -->
+        <test-method signature="searchEmployee()[pri:4, instance:Demo.OrangeHrm@6e171cd7]" started-at="2026-04-10T16:17:03 IST" name="searchEmployee" finished-at="2026-04-10T16:17:12 IST" duration-ms="8921" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- searchEmployee -->
+        <test-method signature="Update()[pri:5, instance:Demo.OrangeHrm@6e171cd7]" started-at="2026-04-10T16:17:12 IST" name="Update" finished-at="2026-04-10T16:17:23 IST" duration-ms="11329" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Update -->
+        <test-method signature="DeleteRecord()[pri:6, instance:Demo.OrangeHrm@6e171cd7]" started-at="2026-04-10T16:17:23 IST" name="DeleteRecord" finished-at="2026-04-10T16:17:32 IST" duration-ms="9274" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- DeleteRecord -->
+        <test-method signature="UploadConfigure()[pri:7, instance:Demo.OrangeHrm@6e171cd7]" started-at="2026-04-10T16:17:32 IST" name="UploadConfigure" finished-at="2026-04-10T16:17:45 IST" duration-ms="12908" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- UploadConfigure -->
+        <test-method is-config="true" signature="TearDown()[pri:0, instance:Demo.OrangeHrm@6e171cd7]" started-at="2026-04-10T16:17:45 IST" name="TearDown" finished-at="2026-04-10T16:17:50 IST" duration-ms="5323" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TearDown -->
+      </class> <!-- Demo.OrangeHrm -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
